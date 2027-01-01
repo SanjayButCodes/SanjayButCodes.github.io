@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sanjay Deep Gangishetty - Resume</title>
+  <style>
+    @page { size: A4; margin: 14mm 15mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 10pt; line-height: 1.4; color: #111827;
+    }
+    a { color: #1d4ed8; text-decoration: none; }
+    header { border-bottom: 2px solid #111827; padding-bottom: 8px; margin-bottom: 12px; }
+    h1 { font-size: 22pt; letter-spacing: 0.01em; line-height: 1.15; }
+    .sub { color: #374151; margin-top: 2px; }
+    .links { margin-top: 4px; font-size: 9.5pt; }
+    .links span + span::before { content: "  |  "; color: #9ca3af; }
+    h2 {
+      font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.08em;
+      border-bottom: 1px solid #d1d5db; padding-bottom: 2px; margin: 13px 0 7px;
+    }
+    .row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+    .row b { font-size: 10.5pt; }
+    .meta { color: #4b5563; font-size: 9.5pt; }
+    .project { margin-bottom: 9px; }
+    ul { margin: 3px 0 0 16px; }
+    li { margin-bottom: 1.5px; }
+    .skills { display: grid; grid-template-columns: 105px 1fr; row-gap: 3px; }
+    .skills dt { font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sanjay Deep Gangishetty</h1>
+    <div class="sub">B.Tech, Artificial Intelligence &amp; Data Engineering (AIDE), IIT Ropar</div>
+    <div class="links">
+      <span><a href="https://github.com/SanjayButCodes">github.com/SanjayButCodes</a></span>
+      <span><a href="https://www.linkedin.com/in/sanjay-gangishetty-2b4b42410/">linkedin.com/in/sanjay-gangishetty-2b4b42410</a></span>
+      <span><a href="https://sanjaybutcodes.github.io">sanjaybutcodes.github.io</a></span>
+    </div>
+  </header>
+
+  <h2>Education</h2>
+  <div class="row"><b>Indian Institute of Technology Ropar</b><span class="meta">B.Tech</span></div>
+  <div>Artificial Intelligence &amp; Data Engineering (AIDE)</div>
+
+  <h2>Projects</h2>
+
+  <div class="project">
+    <div class="row"><b>Nova Hub: personal dashboard with an ESP32 desk display</b><span class="meta"><a href="https://github.com/SanjayButCodes/Nova-Hub">github.com/SanjayButCodes/Nova-Hub</a></span></div>
+    <div class="meta">TypeScript, React 19, Vite, Tailwind CSS, Node.js, Express, Arduino C++ (ESP32), Docker, Capacitor</div>
+    <ul>
+      <li>Built a web app, Node server, Android app and ESP32 firmware in one repository; syncs Google Calendar and Tasks and shows habits, weather, alarms and a focus timer.</li>
+      <li>Integrated the Gemini API for a daily AI briefing, with a local fallback summary when the API is busy or unreachable.</li>
+      <li>Wrote ESP32 firmware that rings alarms offline, shows a live 16x2 LCD preview in the web app, and supports over-the-air updates.</li>
+      <li>Added Android sign-in with PKCE and a Docker + Caddy deployment with automatic HTTPS; firmware logic is covered by host-side tests.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="row"><b>Study Nook: syllabus tracker with an AI study assistant</b><span class="meta"><a href="https://study-nook-eight.vercel.app/">Live demo</a> | <a href="https://github.com/SanjayButCodes/Study-Nook">Source</a></span></div>
+    <div class="meta">TypeScript, React 19, Vite, Tailwind CSS, Firebase, Capacitor, Gemini API</div>
+    <ul>
+      <li>Tracks syllabus progress for Physics, Chemistry and Mathematics, with chapter notes, daily tasks, exams and reminders.</li>
+      <li>Built NOVA, a Gemini-powered tutor that answers study questions and works with tracker data.</li>
+      <li>Added Google sign-in with Firestore sync (and a local guest mode), friend codes with shared task lists, and an Android build through Capacitor.</li>
+    </ul>
+  </div>
+
+  <div class="project">
+    <div class="row"><b>Aegis Smart Cycle Lock: open-source smart bicycle lock (team of 3)</b><span class="meta"><a href="https://github.com/SanjayButCodes/Aegis-Smart-Cycle-Lock">github.com/SanjayButCodes/Aegis-Smart-Cycle-Lock</a></span></div>
+    <div class="meta">ESP32, Arduino Nano, C++, NFC (PN532), KiCad, 3D-printable CAD</div>
+    <ul>
+      <li>Split-node design: an NFC handlebar hub talks over UART to an armored rear hub with a motor-driven deadbolt, siren and motion sensor.</li>
+      <li>Tamper-detection loop sounds the alarm if the cable is cut; the ESP32 deep-sleeps and wakes on an accelerometer interrupt to save power.</li>
+      <li>Repository includes KiCad PCB files, printable enclosures, firmware and an interactive browser simulator.</li>
+    </ul>
+  </div>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Design</dt><dd>UI/UX design, responsive layouts, animation</dd>
+    <dt>Languages</dt><dd>TypeScript, C++, C</dd>
+    <dt>Web &amp; mobile</dt><dd>React, Vite, Tailwind CSS, Node.js, Express, Firebase, Capacitor (Android)</dd>
+    <dt>Embedded</dt><dd>ESP32, Arduino, I2C and UART, NFC, KiCad</dd>
+    <dt>AI &amp; APIs</dt><dd>Gemini API, Google Calendar and Tasks APIs, OAuth 2.0 (PKCE)</dd>
+    <dt>Tools</dt><dd>Git, GitHub, Docker, Vercel</dd>
+    <dt>Learning</dt><dd>Data Structures &amp; Algorithms (DSA), plus new tools across the stack</dd>
+  </dl>
+</body>
+</html>
